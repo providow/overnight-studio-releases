@@ -1,2 +1,2 @@
-# overnight-reels-releases
-Update downloads for the Overnight Reels app
+# overnight-studio-releases
+Update downloads for the Overnight Studio app
